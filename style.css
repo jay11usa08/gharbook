@@ -54,3 +54,48 @@ body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-seri
 }
 html[data-phone] .app .picker input{position:relative}
 html[data-phone] .app .picker input::-webkit-calendar-picker-indicator{position:absolute;inset:0;width:100%;height:100%;opacity:0}
+[data-theme=dark]{--bg:#000;--paper:#101616;--edge:#263333;--soft:#10312c}
+.gx,.gxTools{font-size:14px;min-width:0;overflow-wrap:anywhere}
+.gx{background:var(--paper);border:1px solid var(--edge);border-radius:20px;padding:18px;margin:0 0 16px}
+.gx .gx{padding:12px;margin:10px 0}
+.gx h3,.gxTools h3{font-size:18px;margin:0}
+.gx h4{margin:16px 0 6px}
+.gx small{display:block;color:var(--muted);line-height:1.5;font-size:13px;margin:7px 0}
+.gxButtons,.gxRow{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.gxRow{justify-content:space-between;margin:6px 0}
+.gxTools>.gxButtons{justify-content:flex-end;margin:0 0 12px}
+.gx button,.gxTools button{background:var(--soft);color:var(--green);font-size:13px;min-height:40px;padding:9px 12px}
+.gx button[aria-pressed=true],.gxTools .gxFab,.gx .primary{background:var(--action);color:white}
+.gxGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
+.gxThree{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gxGrid>div,.gxTip{background:var(--soft);padding:14px;border-radius:14px;color:var(--green);font-size:13px;font-weight:500}
+.gxGrid b{display:block;font-size:clamp(17px,2vw,24px);letter-spacing:-.5px;margin-top:6px}
+.gxTip{margin:10px 0}
+.gx label{display:grid;gap:6px;min-width:0;margin:12px 0}
+.gx input,.gx select{width:100%;min-width:0;font-size:16px}
+.gx summary{cursor:pointer;color:var(--green);font-weight:650;padding:8px 0}
+.gx progress{display:block;width:100%;accent-color:var(--action);height:12px;margin:6px auto;animation:gxPop .4s ease-out;transform-origin:left}
+.gx .gxWarn{margin:5px 0;background:#fff2db;color:#904621;text-align:left}
+.gxLoan{padding:8px 16px}.gxLock .gx{width:min(410px,92%)}.gxLock{background:var(--bg)}
+.gxTools .modal{overflow:auto}.gxTools .modal .primary{position:static}
+@keyframes gxPop{from{transform:scaleX(.1)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:no-preference){.gbTrack>div,.plot i{animation:gxPop .55s ease-out;transform-origin:left}}
+@media(prefers-reduced-motion:reduce){.gx progress{animation:none}}
+@media(max-width:760px){.gx{padding:13px}.gxGrid>div{padding:10px}.gxGrid b{font-size:17px}.gxThree{grid-template-columns:repeat(2,minmax(0,1fr))}.gxThree>div:last-child{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between}.gxThree>div:last-child b{margin:0}.gxTools .gxFab{position:fixed;bottom:calc(88px + env(safe-area-inset-bottom));right:15px;z-index:5;width:48px;height:48px;border-radius:50%;font-size:0;gap:0;box-shadow:0 5px 14px #00372840}.gxFab svg{width:24px;height:24px}.gxTools>.gxButtons{justify-content:start}.gxTools .gxButtons button:not(.gxFab){min-height:34px}}
+html[data-phone] .gxThree{grid-template-columns:repeat(2,minmax(0,1fr))}
+html[data-phone] .gxThree>div:last-child{grid-column:1/-1}
+html[data-phone] .gxGrid b{font-size:18px}
+html[data-phone] .gxTools .gxFab{position:fixed;bottom:93px;right:16px;width:48px;height:48px;gap:0;font-size:0;z-index:5;border-radius:50%}
+@media(max-width:760px){
+ .app .dock{padding-right:60px}
+ .app .gxTools .gxFab{right:7px;bottom:calc(15px + env(safe-area-inset-bottom));z-index:7;width:44px;height:44px}
+ .app .dock button{font-size:clamp(10px,2.7vw,12px);min-width:0}
+}
+html[data-phone] .app .dock{padding-right:62px}
+html[data-phone] .app .gxTools .gxFab{right:7px;bottom:calc(15px + env(safe-area-inset-bottom));z-index:7;width:44px;height:44px}
+html[data-phone] .app .dock button{font-size:11px;min-width:0}
+.app .gxTools .gx .primary{position:static}
+.app .gx button[aria-pressed=true],.app .gx .primary{background:#006652;color:#fff}
+.app .gx .entryActions button{min-width:35px;padding:6px}
+.gx .entryActions button[aria-label=Delete]{color:#d33e55}
+.app .gxLock .gx button{min-height:44px}
