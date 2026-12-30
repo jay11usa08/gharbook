@@ -1,1 +1,8 @@
-<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" rx="24" fill="#086758"/><path d="M19 44 50 18 81 44V76Q81 82 75 82H25Q19 82 19 76Z" fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="7"/><path d="M40 42H61M40 50H61M44 42Q61 42 53 54Q50 58 41 58L54 71" fill="none" stroke="#ffd685" stroke-width="4.5" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="512" height="512">
+<defs><linearGradient id="g" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#0e997b"/><stop offset="1" stop-color="#00453f"/></linearGradient></defs>
+<rect width="128" height="128" rx="30" fill="url(#g)"/>
+<g><path d="M21 55 59 24Q64 20 69 24L107 55" stroke="#fffcf1" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="64" cy="54" r="10" fill="#ffc85b"/>
+<path d="M24 65Q43 63 60 75V106Q46 94 24 95Z" fill="#fffcf1"/>
+<path d="M104 65Q85 63 68 75V106Q82 94 104 95Z" fill="#6af1bd"/>
+<path d="m76 86 7 6 13-16" stroke="#03554a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g></svg>
