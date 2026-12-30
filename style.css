@@ -138,3 +138,30 @@ html[data-phone] .fundGrid{grid-template-columns:minmax(0,1fr)}
 html[data-phone] .fundBanner{padding:16px}
 html[data-phone] .fundBanner strong{font-size:24px}
 html[data-phone] .fundFilters input{width:100%}
+.app svg.ga{display:block;width:100%;height:auto;aspect-ratio:5/2;overflow:hidden;border-radius:15px;stroke:none;stroke-width:1}
+.app .fundModal .ga{max-height:136px}
+.app .fundModal select{width:100%;min-width:0}
+.gaSpin{animation:gaTurn 1.45s linear infinite}
+.gaRoad{animation:gaDrive 1s linear infinite}
+.gaCloud{animation:gaFloat 12s ease-in-out infinite alternate}
+.gaRide,.gaPlane{transform:translateX(var(--ride));transition:transform .8s ease-out}
+.gaPlane{animation:gaFly 4s ease-in-out infinite alternate}
+.gaTree,.gaShine,.gaDrop,.gaLamp{transform-box:fill-box;transform-origin:center}
+.gaTree{transform-origin:center bottom;animation:gaWind 3s ease-in-out infinite alternate}
+.gaShine{animation:gaBlink 3s ease-in-out infinite}
+.gaDrop{animation:gaSave 3s ease-in-out infinite}
+.gaLamp{animation:gaLight 3s ease-in-out infinite alternate}
+@keyframes gaTurn{to{transform:rotate(360deg)}}
+@keyframes gaDrive{to{stroke-dashoffset:84}}
+@keyframes gaFloat{from{transform:translateX(-22px)}to{transform:translateX(24px)}}
+@keyframes gaFly{from{transform:translate(var(--ride),7px)}to{transform:translate(var(--ride),-8px)}}
+@keyframes gaWind{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes gaBlink{0%,100%{opacity:.18;transform:scale(.35)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes gaSave{0%{transform:translateY(-25px)}30%,60%{transform:translateY(0)}85%,100%{transform:translateY(24px) scale(.1);opacity:0}}
+@keyframes gaLight{from{opacity:.2}to{opacity:.8}}
+@media(prefers-reduced-motion:reduce){.app svg.ga *{animation:none;transition:none}}
+.app [data-paused=true] .ga *{animation-play-state:paused;transition:none}
+.app .motionToggle{font-size:13px;color:var(--muted);padding:5px}
+.app .fundModal h3+.ga{margin-top:10px;max-height:105px}
+.app .fundModal .ga{background:transparent}
+.app .gaSpin{animation-duration:1.87s}
