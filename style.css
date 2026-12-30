@@ -99,3 +99,42 @@ html[data-phone] .app .dock button{font-size:11px;min-width:0}
 .app .gx .entryActions button{min-width:35px;padding:6px}
 .gx .entryActions button[aria-label=Delete]{color:#d33e55}
 .app .gxLock .gx button{min-height:44px}
+.funds{margin-bottom:18px;overflow-wrap:anywhere}
+.funds small,.funds p,.fundModal small{font-size:13px;line-height:1.5;color:var(--muted);display:block}
+.fundBanner{border-radius:22px;display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:15px;background:radial-gradient(circle at 85% 10%,#108272,transparent 55%),linear-gradient(125deg,#072d39,#075953);padding:26px;color:#fff}
+.fundBanner small,.fundBanner span{color:#c3ebe5;font-size:14px}
+.fundBanner strong{display:block;font-size:clamp(28px,4vw,44px);letter-spacing:-1px;margin:5px 0}
+.fundBanner>div+div{border-left:1px solid #ffffff42;padding-left:22px}
+.fundBanner b{font-size:20px;display:block}
+.fundBanner b+small{margin-top:9px}
+.fundLine,.fundName,.fundFilters>div,.fundIdeas,.fundButtons{display:flex;align-items:center;gap:10px}
+.fundLine{justify-content:space-between;margin:14px 0}
+.fundLine h3,.fundModal h3{margin:0}
+.fundName{min-width:0}
+.fundName i{background:var(--soft);color:var(--green);border-radius:14px;width:44px;height:44px;flex:none}
+.fundIdeas,.fundFilters,.fundButtons{flex-wrap:wrap;gap:7px}
+.fundIdeas{margin-bottom:14px}
+.fundIdeas button,.fundFilters button[aria-pressed=true],.fundButtons button:not(.primary){background:var(--soft);color:var(--green)}
+.funds button,.fundModal button{min-height:42px}
+.fundFilters input{width:220px}
+.fundGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-bottom:15px;align-items:start}
+.fundCard>.fundLine:first-child{margin-top:0}
+.fundCard .fundLine>div+div{text-align:right}
+.fundCard strong{display:block;font-size:24px;color:var(--green)}
+.fundCard progress{display:block;width:100%;height:10px;appearance:none;border:0;border-radius:20px;background:var(--edge);overflow:hidden}
+.fundCard progress::-webkit-progress-bar{background:var(--edge)}
+.fundCard progress::-webkit-progress-value{background:linear-gradient(100deg,#008368,#42d7aa);border-radius:20px}
+.fundCard progress::-moz-progress-bar{background:#079878}
+.fundButtons button{flex:1;white-space:nowrap}
+.fundCard summary{cursor:pointer;font-size:14px;color:var(--green);font-weight:600;padding-top:14px}
+.fundEvent{padding:10px 0;border-top:1px solid var(--edge);font-size:14px;margin:5px 0}
+.fundModal label{display:grid;gap:6px;margin:13px 0}
+.fundModal input{width:100%;min-width:0}
+.app .menu button{padding-inline:10px}
+.funds~.gxTools>.gxButtons{justify-content:flex-start}
+@media(max-width:850px){.fundGrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.fundBanner{padding:18px 14px;gap:8px}.fundBanner>div+div{padding-left:12px}.fundBanner span,.fundBanner small{font-size:12px}.fundBanner strong{font-size:23px}.fundBanner b{font-size:16px}.fundFilters input{width:100%}.fundFilters>div{gap:2px}.fundIdeas button,.fundFilters button{font-size:13px}.fundCard .fundLine{font-size:14px}}
+html[data-phone] .fundGrid{grid-template-columns:minmax(0,1fr)}
+html[data-phone] .fundBanner{padding:16px}
+html[data-phone] .fundBanner strong{font-size:24px}
+html[data-phone] .fundFilters input{width:100%}
