@@ -535,3 +535,5 @@ html[data-hour=evening]{--glow:#ff83482b}
 .petLine17>div:last-child{display:flex}
 @media(max-width:365px){.app .pets17 .bar h3{font-size:16px}.app .banner17 button{font-size:12px;padding:10px}.app .petForm17 .two17{grid-template-columns:1fr}}
 .badges17{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;align-items:start;overflow-wrap:anywhere}.app .ins17 summary b{font-size:15px}.ins17 details[open] summary{margin-bottom:14px}.app .epHero:after{box-shadow:none!important;background-color:transparent!important}
+
+html,body,#root,.app,.epScreen,button,a,input,select,textarea,label,summary{touch-action:manipulation}
