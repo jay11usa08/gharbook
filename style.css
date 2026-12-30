@@ -170,3 +170,45 @@ html[data-phone] .fundFilters input{width:100%}
 .signin .gbRemember small{display:block;font-weight:400;text-align:left;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.45}
 .gbDevice{margin:14px 0;padding:14px;background:var(--soft);border-radius:16px}
 .app .gxTools .gbDevice button{background:var(--paper);border:1px solid var(--edge);min-height:42px}
+html[data-palette=Indigo]{--action:#5143bd;--green:#5143bd;--soft:#eceafe}
+html[data-palette=Berry]{--action:#9b336b;--green:#9b336b;--soft:#ffebf3}
+html[data-palette=Ocean]{--action:#1264a3;--green:#1264a3;--soft:#e2f1ff}
+html[data-theme=dark][data-palette=Indigo]{--green:#c3bbff;--soft:#282342}
+html[data-theme=dark][data-palette=Berry]{--green:#ffb2dd;--soft:#422233}
+html[data-theme=dark][data-palette=Ocean]{--green:#8ad6ff;--soft:#173147}
+.app .vNav,.vBtns{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:10px 0 15px}
+.app .vNav{background:var(--paper);padding:6px;border:1px solid var(--edge);border-radius:16px}
+.app .vNav button,.vBtns button,.vStack article>button,.vBackup button{padding:10px 13px;min-height:40px;color:var(--green);font-size:14px}
+.app .vNav button.active{background:var(--action);color:#fff}
+.app .vNav button:last-child{margin-left:auto;background:var(--soft)}
+.vStack,.vTiles,.vPair{display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:16px;align-items:start}
+.vTiles{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.vTiles button,.vPair>div{display:block;background:var(--paper);color:var(--muted);border:1px solid var(--edge);border-radius:16px;padding:16px;text-align:left;font-size:14px;overflow-wrap:anywhere}
+.vPair>div,.vBtns button,.vStack article>button,.vBackup button{background:var(--soft);border:0}
+.vTiles b,.vPair b,.vHero strong{display:block;color:var(--ink);font-size:21px;margin-top:5px;letter-spacing:-.5px}
+.vSuite .vHero{background:linear-gradient(115deg,#122e43,var(--action));color:white}
+.vSuite .vHero small,.vSuite .vHero strong,.vSuite .vHero p{color:white}
+.vHero strong{font-size:32px}
+.vRow,.vNotice{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--edge);font-size:14px;overflow-wrap:anywhere}
+.vNotice{width:100%;text-align:left}
+.vRow>div:last-child{text-align:right}
+.vRow .vBtns{margin:0;justify-content:flex-end;gap:4px}
+.vRow button{padding:8px;font-size:13px}
+.vSuite small,.vPhoto small{display:block;font-size:13px;color:var(--muted);line-height:1.5}
+.vSuite h3{margin:5px 0 12px}
+.vSuite label,.vForm label{display:grid;gap:6px;margin:12px 0}
+.vSuite select,.vForm input,.vForm select{min-width:0;width:100%}
+.vRed{color:#cb4747}.vMint,.vPhoto b{color:var(--green)}
+.vWarning{color:#923e14;background:#fff0d5;width:100%;padding:12px;margin-bottom:12px}
+.vPhoto img{display:block;width:100%;max-height:210px;object-fit:contain;border-radius:14px;margin-top:8px}
+.vPhoto b{font-size:13px}.vPhoto .vRow{padding:8px 0}
+.app .vPhoto summary{font-size:12px;padding-top:8px}
+.vStack progress{width:100%;accent-color:var(--action)}
+.app .mobileMenu article{overflow:auto}
+@media(prefers-reduced-motion:no-preference){.vPhoto b{animation:gbMark .6s ease-out}.vStack,.vDash,.funds,.gbLoans{animation:gbAppear .24s ease-out}}
+@keyframes gbMark{50%{transform:scale(1.1)}}
+@keyframes gbAppear{from{opacity:.55;transform:translateY(4px)}}
+@media(max-width:800px){.vStack{grid-template-columns:1fr}.vTiles{grid-template-columns:repeat(2,minmax(0,1fr))}.vTiles b,.vPair b{font-size:17px}.vTiles button,.vPair>div{padding:12px}.app .vNav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}.app .vNav button{font-size:13px;padding:8px 3px}.app .vNav button:last-child{width:100%}}
+html[data-phone] .vStack{grid-template-columns:1fr}
+html[data-phone] .vTiles{grid-template-columns:1fr 1fr}
+html[data-phone] .app .vNav button{font-size:13px;padding:8px 10px}
