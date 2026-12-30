@@ -332,3 +332,117 @@ html:not([data-phone]) .epStat strong{font-size:25px}}
 .app .epScreen .gxTools .gxFab svg{width:26px;height:26px}
 .epScreen .vTiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 }
+html[data-theme=dark]{--bg:#071314;--paper:#102123;--edge:#213839;--ink:#effbf8;--muted:#a0bdb8;--soft:#183936;--green:#75edbc;--action:#007459;--ep1:#043d39;--ep2:#068063;color-scheme:dark}
+html[data-palette="Royal Titanium"]{--ep1:#252b37;--ep2:#667284;--action:#435369}
+html[data-palette="Aurora Purple"]{--ep1:#292261;--ep2:#814bce;--action:#6a42c1}
+html[data-palette="Luxury Gold"]{--ep1:#382213;--ep2:#936220;--action:#8b5808}
+html[data-palette="Frosted Glass"]{--ep1:#134170;--ep2:#199584;--action:#19628e;--green:#135c84;--soft:#dbf2ff}
+html[data-theme=dark][data-palette="Royal Titanium"]{--green:#c6d8ef;--bg:#0f1014;--paper:#1e2127;--edge:#343b45;--muted:#b6c1ce;--soft:#303947}
+html[data-theme=dark][data-palette="Aurora Purple"]{--green:#cebeff;--bg:#110d20;--paper:#221c37;--edge:#3b3057;--muted:#bfb1d5;--soft:#362c54}
+html[data-theme=dark][data-palette="Luxury Gold"]{--green:#ffd376;--bg:#110f0a;--paper:#221d17;--edge:#413724;--muted:#cdbfa6;--soft:#3c2e19}
+html[data-theme=dark][data-palette="Frosted Glass"]{--green:#89ddff;--soft:#19384b;--bg:#081721;--paper:#142c3a}
+html[data-hour]{--glow:color-mix(in srgb,var(--ep2) 24%,transparent);overscroll-behavior-y:contain}
+html[data-hour=morning]{--glow:color-mix(in srgb,#ecac51 16%,transparent)}
+html[data-hour=day]{--glow:color-mix(in srgb,var(--ep2) 13%,transparent)}
+html[data-hour] body{overscroll-behavior-y:contain;background:var(--bg)}
+.epScreen:before{content:"";position:fixed;z-index:-1;inset:0;background:radial-gradient(ellipse at 90% 1%,var(--glow),transparent 56%),linear-gradient(color-mix(in srgb,var(--bg) 82%,transparent),color-mix(in srgb,var(--bg) 92%,transparent)),var(--mywall,none) center/cover no-repeat}
+.epScreen{isolation:isolate}
+.app .epScreen :is(.epPanel,.epStat,.epForecast,.vTiles button,.vNav,.menu,.gxHome,.fundCard,.gbCard){background:color-mix(in srgb,var(--paper) 84%,transparent);backdrop-filter:blur(15px);box-shadow:inset 0 1px 0 #ffffff09,0 5px 14px #00161106}
+.epScreen .epAvatar{outline:2px solid var(--green);outline-offset:2px}
+.epHead .epControls .epAvatar{margin-left:5px;margin-right:4px}
+.app .epHero .mini16{display:block;position:absolute;right:4%;top:8px;z-index:0;width:30%;height:55%;max-width:165px;stroke-width:1;filter:drop-shadow(0 7px 8px #00232331);pointer-events:none}
+.epHero .epCap,.epHero strong,.app .epHero>small{position:relative;z-index:1;max-width:68%}
+.epHero .epCap{width:fit-content}
+.app .epHero strong{font-size:clamp(25px,4vw,39px);letter-spacing:-.8px}
+.epHero[aria-hidden=true] .mini16 *{animation-play-state:paused}
+.epHero[aria-hidden=false] .mini16{animation:rise16 .55s ease-out}
+.money16{animation:coin16 3s ease-in-out infinite}
+.epCards{perspective:950px}
+.epHero{transform-origin:50% 70%;transition:transform .4s,opacity .4s}
+.epHero[aria-hidden=true]{transform:scale(.95) rotateY(6deg);opacity:.7}
+.epStat .epDonut span{position:relative;isolation:isolate;overflow:hidden}
+.epStat .epDonut span:before{content:"";position:absolute;inset:0;z-index:-1;background:color-mix(in srgb,var(--green) 25%,transparent);transform:translateY(calc(100% - var(--done)))}
+.epStat .epDonut span:after{content:"";position:absolute;z-index:-1;left:-30%;width:160%;height:160%;border-radius:42%;top:calc(100% - var(--done));background:color-mix(in srgb,var(--green) 17%,transparent);animation:swirl16 6s linear infinite}
+.app .vTiles .hill16{width:100%;height:35px;display:block;margin-top:8px;color:var(--green)}
+.hill16 polyline{stroke-dasharray:1;animation:draw16 1.15s ease-out}
+.exchange16,.pulse16{display:flex;align-items:center;justify-content:center;height:35px;color:var(--green);margin-top:8px;gap:13px}
+.exchange16 span,.pulse16 svg{height:30px;width:30px;font-size:15px;display:grid;place-items:center;border-radius:50%;background:var(--soft)}
+.exchange16 span{animation:exchange16 2.7s ease-in-out infinite alternate}
+.exchange16 span:last-child{animation-direction:alternate-reverse}
+.pulse16 svg{padding:5px;animation:pulse16 3s ease-in-out infinite}
+.vTiles .exchange16 b{margin:0;color:var(--green)}
+.look16{border-top:1px solid var(--edge);margin:15px 0}
+.app .look16 .battery16{display:flex;align-items:center;gap:10px}
+.look16 input[type=checkbox]{width:21px;height:21px;accent-color:var(--action)}
+.look16 input[type=file]{width:100%;min-width:0;font-size:14px}
+html[data-density=compact] .epStat .epDonut{width:54px;height:54px}
+html[data-density=compact] .epStat .epDonut span{width:43px;height:43px;font-size:13px}
+html[data-density=compact] .epBars{height:54px}
+html[data-density=compact] .app .vTiles button{padding:10px}
+html[data-density=compact] .app .vTiles :is(.hill16,.exchange16,.pulse16){display:none}
+html[data-density=large] .app .epStat .epDonut{width:98px;height:98px}
+html[data-density=large] .app .epBars{height:98px}
+html[data-density=large] .app .epStat .epDonut span{width:76px;height:76px;font-size:21px}
+html[data-density=large] .app .vTiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+html[data-density=large] .vTiles b{font-size:23px}
+.app .epScreen .gxTools .modal.create16{width:min(360px,96%);margin-bottom:22px;border-radius:32px;padding:20px;background:color-mix(in srgb,var(--paper) 96%,transparent)}
+.app .star16{display:grid;position:relative;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.app .star16 button{min-height:94px;flex-direction:column;gap:8px;animation:fan16 .33s ease-out both;border-radius:22px;font-size:15px}
+.app .star16 button:nth-child(2){animation-delay:.05s}
+.app .star16 button:nth-child(3){animation-delay:.09s}
+.app .star16 button:nth-child(4){animation-delay:.13s}
+.app .star16 button svg{width:28px;height:28px}
+.app .create16 .gxRow h3{margin:0}
+.app .epScreen .dock button.active svg{animation:bounce16 .47s ease-out}
+.epScreen .epControls .epAvatar{animation:ring16 4s ease-in-out infinite}
+.tab13 .vNotice{animation:notice16 .32s ease-out both;animation-delay:calc(var(--step)*42ms)}
+.gaBike:not([data-stage="4"]) :is(.gaSpin,.gaRoad){animation:none}
+.gaBike[data-stage="4"] .gaRide{animation:ride16 4s ease-in-out infinite alternate}
+html[data-hour] .vFx{position:relative;z-index:42}
+.pull16{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:var(--paper);box-shadow:0 5px 22px #0002;color:var(--green);padding:10px 16px;border-radius:30px;white-space:nowrap;pointer-events:none;font-size:14px}
+.celebrate16{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.celebrate16 i{position:absolute;top:-15px;width:7px;height:13px;border-radius:3px;animation:fall16 1.3s ease-in forwards}
+.surge16{position:absolute;inset:auto -20% -100px;height:300px;border-radius:50%;background:linear-gradient(#16cd963d,transparent);animation:surge16 1.15s ease-out forwards}
+.Expense .surge16,.Payment .surge16{background:linear-gradient(transparent,#ff9c653b);top:-80px}
+.water16{position:fixed;pointer-events:none;border-radius:50%;z-index:120;width:42px;height:42px;background:var(--green);animation:water16 .45s ease-out forwards}
+.app .epScreen .epControls .epBell b{background:#b72838}
+.epSplash{display:grid;align-content:center;justify-items:center;font-weight:600}
+.epSplash img,main>.logo img{animation:rise16 .6s ease-out}
+@keyframes rise16{from{opacity:0;transform:translateY(10px) scale(.91)}}
+@keyframes water16{from{transform:translate(-50%,-50%) scale(.25);opacity:.22}to{transform:translate(-50%,-50%) scale(1.6);opacity:0}}
+@keyframes surge16{from{opacity:0;transform:translateY(60px)}35%{opacity:1}to{opacity:0;transform:translateY(-210px)}}
+@keyframes fall16{to{transform:translate(32px,105vh) rotate(620deg);opacity:0}}
+@keyframes coin16{0%,65%,100%{transform:translateY(0)}35%{transform:translateY(-6px)}}
+@keyframes swirl16{to{transform:rotate(360deg)}}
+@keyframes draw16{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes exchange16{to{transform:translateX(8px)}}
+@keyframes pulse16{45%{box-shadow:0 0 0 6px #22bc8b1a}}
+@keyframes bounce16{45%{transform:translateY(-5px) scale(1.08)}}
+@keyframes notice16{from{opacity:.1;transform:translateX(13px)}}
+@keyframes ring16{50%{outline-offset:4px;outline-color:var(--ep2)}}
+@keyframes ride16{from{transform:translateX(-55px)}to{transform:translateX(58px)}}
+@keyframes fan16{from{opacity:0;transform:scale(.6) translateY(10px)}}
+@media(max-width:760px){
+html body .app .epScreen .dock{inset:auto 10px calc(9px + env(safe-area-inset-bottom));border-radius:35px;padding:6px;background:color-mix(in srgb,var(--paper) 94%,transparent);border:1px solid var(--edge);backdrop-filter:blur(16px);box-shadow:0 6px 24px #00161524}
+html body .app .epScreen .dock button{border-radius:26px}
+html body .app .epScreen .gxTools .gxFab{border-radius:50%;bottom:calc(19px + env(safe-area-inset-bottom));width:52px;height:52px;border:2px solid var(--paper)}
+.epScreen .epHero .mini16{width:29%;right:3%;top:8px}
+.epScreen .epHero strong{font-size:clamp(23px,7.2vw,32px)}
+.epScreen .epHero .epCap{font-size:13px}
+.app .epScreen .epHero .epCap button{padding:3px}
+}
+html[data-phone] body .app .epScreen .dock{inset:auto 10px calc(9px + env(safe-area-inset-bottom));border-radius:34px;padding:6px}
+html[data-phone] body .app .epScreen .gxTools .gxFab{border-radius:50%;bottom:calc(19px + env(safe-area-inset-bottom))}
+html[data-power=low] *{backdrop-filter:none!important}
+html[data-power=low] *,html[data-power=low] *:before,html[data-power=low] *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.app .fold16>button{width:100%;display:flex;justify-content:space-between;padding:11px 0;background:none;border:none;color:inherit;font-weight:700;font-size:16px;align-items:center}
+.fold16 span{font-size:13px;opacity:.85}
+.app .star16{display:block;width:min(100%,272px);height:256px;margin:12px auto}
+.app .star16:before,.app .star16:after{content:"";position:absolute;inset:40px;border-radius:50%;border:2px dashed #35b59675}
+.app .star16:after{content:"+";inset:calc(50% - 24px);background:#006354;color:white;font-size:26px;display:grid;place-items:center;border:none}
+.app .star16 button{position:absolute;display:flex;align-items:center;justify-content:center;min-height:0;width:84px;height:84px;border-radius:50%;padding:2px;top:0;left:calc(50% - 42px);font-size:13px;background:var(--card,#0b6357);border:1px solid #24a48166}
+.app .star16 button:nth-child(2){top:86px;left:0}
+.app .star16 button:nth-child(3){top:86px;left:auto;right:0}
+.app .star16 button:nth-child(4){top:auto;bottom:0}
+.app .star16 button{background:var(--soft);color:var(--ink)} .app svg.ga{overflow:hidden}
