@@ -165,3 +165,8 @@ html[data-phone] .fundFilters input{width:100%}
 .app .fundModal h3+.ga{margin-top:10px;max-height:105px}
 .app .fundModal .ga{background:transparent}
 .app .gaSpin{animation-duration:1.87s}
+.signin label.gbRemember{display:flex;align-items:flex-start;gap:12px;cursor:pointer;font-size:15px;line-height:1.4;margin:14px 0 20px;font-weight:650}
+.signin .gbRemember input[type=checkbox]{appearance:auto;flex:none;width:20px;min-width:20px;height:20px;margin:1px 0 0;padding:0;accent-color:#08735e}
+.signin .gbRemember small{display:block;font-weight:400;text-align:left;font-size:13px;color:var(--muted);margin-top:3px;line-height:1.45}
+.gbDevice{margin:14px 0;padding:14px;background:var(--soft);border-radius:16px}
+.app .gxTools .gbDevice button{background:var(--paper);border:1px solid var(--edge);min-height:42px}
