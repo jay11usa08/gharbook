@@ -602,3 +602,76 @@ html,body,#root,.app,.epScreen,button,a,input,select,textarea,label,summary{touc
 [data-quality=ultra] .tank17:after{content:"";position:absolute;background:#38e8cd88;bottom:calc(var(--fill) - 46px);left:-8%;width:116%;height:50px;border-radius:42%;animation:sea19 4s linear infinite}
 .app .prize17>div{pointer-events:none;animation:arrive19 .4s}
 @media(max-width:480px){.app .epScreen{padding-inline:12px}.app .gbTotal strong{overflow-wrap:anywhere}.app .gbOverview,.app .gbTotal,.app .gbLoans{min-width:0}}
+html .app .epScreen :is(.vWarning,.gxWarn,.notice,.gbCatch,.epEvent:first-of-type i,.late19){
+ background:var(--soft)!important;background:color-mix(in srgb,var(--green) 8%,var(--paper))!important;
+ color:var(--green)!important;border:1px solid color-mix(in srgb,var(--green) 24%,var(--edge))!important;box-shadow:none
+}
+html .app .epScreen :is(.vWarning,.gxWarn,.notice){border-radius:16px;display:flex;align-items:center;text-align:left;justify-content:flex-start;font-size:14px;line-height:1.45;gap:11px;width:100%;padding:13px 14px;white-space:normal;font-weight:600}
+.app :is(.vWarning,.gxWarn):before{content:"!";display:grid;place-items:center;flex:0 0 23px;height:23px;border-radius:50%;background:var(--soft);border:1.5px solid currentColor;font-weight:800}
+.app .banner17{background:radial-gradient(circle at 79% 50%,#ffffff15 0 19%,transparent 19.4%),radial-gradient(circle at 79% 50%,#ffffff12 0 27%,transparent 27.4%),linear-gradient(115deg,var(--ep1),var(--ep2))}
+.app .banner17 button{background:var(--paper);color:var(--green)}.app .banner17 small{color:#fff}
+.app .island20{position:fixed;top:calc(12px + env(safe-area-inset-top));bottom:auto;left:50%;transform:translateX(-50%);border-radius:40px;z-index:100;white-space:normal;width:max-content;max-width:92vw;pointer-events:none;background:var(--ink);color:var(--paper);border:1px solid var(--edge);animation:pop20 .28s}
+@keyframes pop20{from{scale:.8;opacity:.2}}
+.app .panel20{display:grid;gap:14px;grid-template-columns:minmax(0,1fr);max-width:860px;margin:12px auto}
+.panel20 article{margin:0}
+.app .walletgrid20{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(132px,45%),1fr));gap:10px;margin:12px 0}
+.walletgrid20>div{padding:14px 12px;border:1px solid var(--edge);background:linear-gradient(125deg,var(--soft),var(--paper));border-radius:16px;display:grid;gap:8px}
+.walletgrid20 b{font-size:19px;color:var(--green);overflow-wrap:anywhere}
+.app :is(.assist20,.care20,.panel20,.goal20) :is(small,p){line-height:1.55;white-space:normal;overflow-wrap:anywhere}
+.app :is(.assist20,.care20,.panel20,.goal20) p{font-size:14px;color:var(--muted)}
+.app .line20{display:flex;gap:9px;flex-wrap:wrap;justify-content:space-between;align-items:center;overflow-wrap:anywhere;padding:12px 0;border-bottom:1px solid var(--edge)}
+.line20 small,.care20 b{display:block}
+.line20>div{flex:1;min-width:90px}
+.app .form20{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:14px}
+.app .form20 :is(label,input,select){min-width:0;max-width:100%;width:100%;margin:0}
+.app .form20 label{display:grid;gap:6px}
+.app .care20 details,.goal20,.assist20{margin-top:12px;border:1px solid var(--edge);background:var(--paper);border-radius:17px;padding:14px}
+.app :is(.care20,.goal20,.assist20) summary{font-weight:650;font-size:14px;cursor:pointer;color:var(--green)}
+.assist20 button{display:flex;margin-top:9px;text-align:left;width:100%;white-space:normal}
+.app .care20 progress{width:100%;accent-color:var(--green)}
+.app .room20{overflow:hidden;display:block;width:100%;height:118px;position:relative;border-radius:17px;background:linear-gradient(90deg,transparent 20%,#fff1 20% 21%,transparent 21% 79%,#fff1 79% 80%,transparent 80%),linear-gradient(var(--soft) 73%,var(--edge) 73%);margin:12px 0}
+.room20:before{content:'';position:absolute;top:10px;right:13%;width:65px;height:54px;border:5px solid var(--paper);border-radius:30px 30px 0 0;background:linear-gradient(90deg,transparent 48%,var(--paper) 48% 52%,transparent 52%),linear-gradient(transparent 47%,var(--paper) 47% 53%,transparent 53%),linear-gradient(var(--ep2),#fff9)}
+.app .room20 svg.kit17{position:absolute;left:10%;width:103px;bottom:7px;animation:walk20 14s ease-in-out infinite alternate}
+.room20 i{position:absolute;right:26%;bottom:9px;width:19px;height:19px;border-radius:50%;background:radial-gradient(circle at 30% 20%,white,var(--green) 50%,var(--ep1))}
+.room20.playroom20 i{animation:hop17 .48s infinite}
+@keyframes walk20{0%,30%{left:6%}60%,100%{left:48%}}
+.app .weight20{width:100%;height:82px;color:var(--green);background:var(--soft);border-radius:12px}
+.marks20{display:flex;gap:5px;margin-block:14px}.marks20 span{flex:1;border-radius:8px;padding:8px 2px;text-align:center;background:var(--edge);font-size:13px}.marks20 .lit20{background:var(--action);color:white}
+.app .story20{max-width:480px;width:100%;margin:auto;min-height:440px;display:flex;flex-direction:column;justify-content:space-between;padding:22px;border-radius:28px;background:radial-gradient(circle at 98% 42%,#ffffff15 0 22%,transparent 22.3% 28%,#fff1 28% 36%,transparent 36.2%),linear-gradient(145deg,var(--ep1),var(--ep2));color:white}
+.story20>div,.story20 footer{display:flex;gap:6px;justify-content:space-between}
+.app .story20>div button{flex:1;min-height:24px;padding:0;background:linear-gradient(transparent 44%,#ffffff40 44% 58%,transparent 58%)}
+.app .story20>div button.on20{background:linear-gradient(transparent 44%,white 44% 58%,transparent 58%)}
+.story20 section{animation:page19 .36s}.app .story20 :is(small,p,h3){color:white}.story20 strong{display:block;letter-spacing:-1.2px;font-size:clamp(30px,9vw,46px);margin:12px 0;overflow-wrap:anywhere}
+.app .story20 footer button{border-radius:30px;background:#0004;color:white;padding:12px 17px}
+.app .reach20{display:none}
+.app .check20{display:flex;align-items:center;gap:8px}.app .check20 input{width:19px}
+.app .vRow,.vBtns{flex-wrap:wrap}
+@media(max-width:760px){
+[data-reach=on] .app .reach20{display:flex;gap:3px;justify-content:center;position:fixed;inset:auto 12px calc(85px + env(safe-area-inset-bottom));z-index:8;background:var(--paper);padding:5px;border-radius:20px;border:1px solid var(--edge)}
+.app .reach20 button{flex:1;font-size:11px;padding:8px 2px;white-space:normal}
+[data-reach=on] .app .epScreen{padding-bottom:175px}
+}
+@media print{
+body:has(.story20) *{visibility:hidden}
+body:has(.story20) .story20,body:has(.story20) .story20 *{visibility:visible;color:black!important;animation:none!important}
+body:has(.story20) .app .story20{display:block;position:absolute;top:0;left:0;max-width:100%;background:white}
+body:has(.story20) .story20 :is(footer,div){display:none}
+body:has(.story20) .story20 section{display:block!important;border-bottom:1px solid #aaa;padding:10px;break-inside:avoid}
+body:has(.story20) .story20 strong{font-size:21px;margin:4px}
+body:has(.story20) .story20 p{margin:4px}
+}
+@media print{
+ body:has(.story20) .app .print,body:has(.story20) .app .epScreen>:not(.storywrap20),body:has(.story20) .storywrap20>button{display:none!important}
+ body:has(.story20) .app .epScreen,body:has(.story20) .storywrap20{display:block!important;width:100%!important;height:auto!important;min-height:0!important;max-width:none!important;padding:0!important;margin:0!important;transform:none!important}
+ body:has(.story20) .app .story20{display:grid;grid-template-columns:1fr 1fr;gap:14px;position:relative;padding:10px;min-height:auto}
+ body:has(.story20) .app .story20>small{grid-column:1/-1;font-size:16px}
+ body:has(.story20) .app .story20 section{padding:12px;border:1px solid #c1cbcd;border-radius:12px}
+ body:has(.story20) .app .story20 section h3{font-size:14px;margin:0}
+}
+@media print{
+ html:has(.story20),body:has(.story20),body:has(.story20) *{min-height:0!important;max-height:none!important;box-shadow:none!important;overflow:visible!important}
+ body:has(.story20) .app .story20{position:absolute!important;inset:0 auto auto 0!important;width:100%!important;height:max-content!important}
+ body:has(.story20) #root,body:has(.story20) .app{height:auto!important;padding:0!important;margin:0!important}
+ body:has(.story20) :before,body:has(.story20) :after{display:none!important}
+}
+@media print{body:has(.story20)>:not(#root){display:none!important}html:has(.story20),body:has(.story20){height:0!important;padding:0!important;margin:0!important}}

@@ -1,0 +1,43 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GharBook Offline</title>
+<style>*{box-sizing:border-box;touch-action:manipulation}body{max-width:580px;margin:auto;background:#071314;color:#f4fff9;font:16px system-ui;padding:24px}button,input,select,section{display:block;color:inherit;background:#102626;border:1px solid #234241;border-radius:16px;padding:16px;margin:12px 0;width:100%;font:inherit}button{background:#075949;font-weight:600}small,h2{color:#84ebbd}p{line-height:1.6;overflow-wrap:anywhere}h2{font-size:18px}h1{letter-spacing:-1px}#notice{color:#cbdfd9}</style>
+<main><small>GHARBOOK · OFFLINE</small><h1>Saved dashboard</h1><p id="notice">Use your vault passphrase to view the last encrypted backup. Reconnect to make changes.</p>
+<form><input required id="member" placeholder="Member ID" autocomplete="off"><input required id="password" placeholder="Vault passphrase" type="password"><button>Unlock saved copy</button></form>
+<div id="data"></div><button id="retry">Reconnect</button></main>
+<script>
+const bytes20=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0))
+function base20(buf){let a=new Uint8Array(buf),s='';for(let i=0;i<a.length;i+=8000)s+=String.fromCharCode(...a.subarray(i,i+8000));return btoa(s)}
+async function key20(pass,salt){
+ const key=await crypto.subtle.importKey('raw',new TextEncoder().encode(pass),'PBKDF2',false,['deriveKey'])
+ return crypto.subtle.deriveKey({name:'PBKDF2',iterations:600000,salt:bytes20(salt),hash:'SHA-256'},key,{name:'AES-GCM',length:256},false,['encrypt','decrypt'])
+}
+async function decrypt20(key,blob){return JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes20(blob.iv)},key,bytes20(blob.data))))}
+async function encrypt20(key,salt,val){const iv=crypto.getRandomValues(new Uint8Array(12));return JSON.stringify({v:1,salt,iv:base20(iv),data:base20(await crypto.subtle.encrypt({name:'AES-GCM',iv},key,new TextEncoder().encode(JSON.stringify(val))))})}
+
+const el=x=>document.getElementById(x),form=document.querySelector('form'),out=el('data')
+let book
+function add(parent,tag,text){const e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
+const money=n=>'₹'+Number(n).toLocaleString('en-IN',{maximumFractionDigits:2})
+function draw(month){
+ out.replaceChildren()
+ const rows=new Map
+ for(const x of book.events)if(x.row){if(x.op==='delete')rows.delete(x.row.key);else rows.set(x.row.key,x.row)}
+ const a=Array.from(rows.values()),dated=a.filter(x=>x.date.startsWith(month)&&['Expense','Payment','Income'].includes(x.kind))
+ const pick=add(out,'select','')
+ for(const m of [...new Set([book.snapshot.month,...a.map(x=>x.date.slice(0,7))])].sort().reverse())add(pick,'option',m)
+ pick.value=month;pick.onchange=()=>draw(pick.value)
+ for(const k of ['Income','Expense','Payment'])add(out,'section',(k==='Payment'?'EMI payments':k)+' · '+money(dated.filter(x=>x.kind===k).reduce((n,x)=>n+x.amount,0)))
+ for(const [label,lines] of [['Wallets',book.snapshot.wallets.map(([x,v])=>x+' · '+money(v))],['Open EMIs',book.snapshot.loans.map(([n,d,p,l])=>n+' · '+money(p)+' due '+d+' · '+money(l)+' left')],['Month entries',dated.map(x=>x.date+' · '+x.name+' · '+money(x.amount))],['Goals',a.filter(x=>x.kind==='Goal'&&!x.category?.startsWith('GB3:')).map(x=>x.name+' · '+money(x.paid)+' saved')],['Private ledger',book.personal.map(x=>x.date+' · '+x.name+' · '+money(x.amount))]]){
+ const group=add(out,'details','');add(group,'summary',label+' ('+lines.length+')');for(const line of lines)add(group,'p',line);group.style.padding='14px 0'
+ }
+ add(out,'button','Lock').onclick=lock
+}
+function lock(){book=null;out.replaceChildren();form.hidden=false;form.reset();el('notice').textContent='Offline copy locked.'}
+form.onsubmit=async e=>{e.preventDefault();try{
+ const user=el('member').value.trim(),blob=JSON.parse(localStorage.getItem('gb.vault20.'+user))
+ book=await decrypt20(await key20(el('password').value,blob.salt),blob)
+ if(book.user!==user)throw Error()
+ el('password').value='';form.hidden=true;el('notice').textContent='Read-only · saved '+book.snapshot.date;draw(book.snapshot.month)
+ }catch{lock();el('notice').textContent='No matching backup or incorrect passphrase. Set up Private vault online first.'}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&book)lock()})
+el('retry').onclick=()=>location.assign('https://jay11usa08.github.io/gharbook/?v=20')
+</script></html>
