@@ -675,3 +675,33 @@ body:has(.story20) .story20 p{margin:4px}
  body:has(.story20) :before,body:has(.story20) :after{display:none!important}
 }
 @media print{body:has(.story20)>:not(#root){display:none!important}html:has(.story20),body:has(.story20){height:0!important;padding:0!important;margin:0!important}}
+.app .epScreen .epHero .epSplit button,.app .epScreen .epHero .hero21,.app .jump21{background:transparent;border:none;box-shadow:none;display:grid;justify-items:start;justify-content:start;gap:4px;text-align:left;padding:0;color:inherit;white-space:normal;min-width:0;position:relative;z-index:1;border-radius:8px}
+.app .epScreen .epHero .epSplit button{min-height:44px;align-content:center}
+.app .epScreen .epHero .epSplit button small{font-weight:500;line-height:1.25}
+.app .epScreen .epHero .hero21{max-width:68%;min-height:40px}
+.app .epScreen .epHero .hero21 strong{max-width:100%;margin:0}
+.app .epScreen .tx21{background:var(--paper);margin:14px 0;border:1px solid var(--edge);border-radius:22px;padding:16px;min-width:0}
+.app .tx21 header,.line21{display:flex;gap:6px;align-items:center;justify-content:space-between}
+.app .tx21 header h3{font-size:19px;letter-spacing:-.6px;margin:0}
+.app .tx21 header button{background:none;color:var(--green);padding:8px 0 8px 6px;font-size:13px}
+.txTabs21{display:flex;background:var(--bg);padding:4px;border-radius:15px;margin:10px 0}
+.app .txTabs21 button{background:none;color:var(--muted);font-size:13px;padding:11px 3px;flex:1;border-radius:12px;font-weight:600;min-width:0}
+.app .txTabs21 button[aria-pressed=true]{background:var(--soft);color:var(--green)}
+.line21{font-size:14px;margin-block:13px 7px}
+.app .tx21 .entry{border-bottom:none;border-top:1px solid var(--edge);padding-block:13px}
+.app .tx21 .entryBody{min-width:0}.tx21 .entryBody :is(strong,small){display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tx21 .entryBody small{font-size:12px;margin-top:3px}
+.app .all21{width:100%;margin-top:8px}
+.app .history21 .filters{display:flex;flex-wrap:wrap}
+.app .history21 .buttons{display:flex;flex-wrap:wrap}
+.app [role=button],.app .breakdown section>div{cursor:pointer}
+.app .logo img{border-radius:24%}
+.app .epScreen .tx21 header{position:static;box-shadow:none;padding:0}
+@media(max-width:370px){.app .epScreen .tx21{padding:11px}.app .tx21 header h3{font-size:17px}.app .txTabs21 button{font-size:11px}.app .tx21 header button{font-size:12px}}
+.app .total21{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px;border-radius:16px;background:var(--soft);margin:12px 0}
+.total21 strong{font-size:23px;letter-spacing:-.8px;display:block;margin-top:5px;color:var(--green)}
+.app .total21 button{padding:11px;font-size:13px}
+.app .grid:has(>article:only-child){grid-template-columns:1fr}
+.app .epShort button{line-height:1.2}
+@media(max-width:450px){.app .epShort button{font-size:11.5px}.app .epScreen .epRow{margin-bottom:10px}.app .history21 .filters button{font-size:12px;padding:10px}}
+.app .epHead .logo{color:var(--ink)}.app .epHead .logo img{width:39px;height:39px;background:white;box-shadow:0 2px 6px #0001}.logo img,.epSplash img{background:white;border-radius:24%}.app .epScreen .epHead{padding-inline:0}
