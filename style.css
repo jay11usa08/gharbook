@@ -705,3 +705,5 @@ body:has(.story20) .story20 p{margin:4px}
 .app .epShort button{line-height:1.2}
 @media(max-width:450px){.app .epShort button{font-size:11.5px}.app .epScreen .epRow{margin-bottom:10px}.app .history21 .filters button{font-size:12px;padding:10px}}
 .app .epHead .logo{color:var(--ink)}.app .epHead .logo img{width:39px;height:39px;background:white;box-shadow:0 2px 6px #0001}.logo img,.epSplash img{background:white;border-radius:24%}.app .epScreen .epHead{padding-inline:0}
+.login .art{background:#fff;color:#30251f}.login .art .logo,.login .art h1,.login .art h1 em{color:#30251f}.login .art>img{width:65%;max-width:312px;align-self:center;margin:auto;object-fit:contain;mask-image:none}.login .art .logo img{width:42px;height:42px}.epSplash img{background:white;box-shadow:0 4px 16px #1f14221a}
+@media(max-width:760px){.login .art>img{position:absolute;right:3%;bottom:6%;width:43%;height:75%;mask-image:none}.login .art h1{max-width:53%;font-size:clamp(19px,5.2vw,25px)}}
