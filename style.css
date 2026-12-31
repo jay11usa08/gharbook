@@ -773,3 +773,82 @@ html[data-power=normal] .app .epScreen :is(.tx21 .entry:nth-child(-n+4),.gbMonth
 html[data-power=normal] .app .epScreen :is(.epShort button i,.epSplit button,.epEvent,.txTabs21 button,.fundButtons button,.gbNext button,.primary){transition:scale .13s ease-out,background-color .16s}
 html[data-power=normal] .app .epScreen :is(.epShort button:active i,.epSplit button:active,.epEvent:active,.txTabs21 button:active,.fundButtons button:active,.gbNext button:active,.primary:active){scale:.96}
 }
+
+.app .strip26,.app .rail26,.app .studio26,.app .pay26,.app .aid26{font-variant-numeric:tabular-nums;line-height:1.37;color:var(--ink)}
+.app .strip26{display:flex;align-items:center;gap:6px;margin:0 0 13px}
+.app .strip26 button{display:flex;align-items:center;justify-content:center;border:1px solid var(--edge);background:var(--paper);color:var(--green);font-size:20px;border-radius:16px;min-height:44px;min-width:40px;padding:6px}
+.app .strip26 button:first-child{flex:1;text-align:left;justify-content:flex-start;gap:9px;font-size:13px;color:var(--ink);padding:8px 10px;min-width:0}
+.strip26 button span:nth-child(2){display:grid;min-width:0;gap:1px}
+.strip26 b,.strip26 small{overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.app .strip26 small{font-size:11px;color:var(--muted)}
+.app .strip26.compact small,.app .strip26.hidden button:first-child{display:none}
+.app .strip26.hidden{justify-content:flex-end}
+.app .strip26.wide button:first-child{font-size:16px;padding:14px}
+.orb26{flex:none;width:30px;height:30px;background:radial-gradient(circle at 40% 40%,#ffdf85 0 14%,transparent 16%),linear-gradient(165deg,#5479c2,#9ed7fd 56%,#33759c 57%,#213a68);border-radius:50%}
+html[data-hour=evening] .orb26,html[data-scene26=sunrise] .orb26{background:radial-gradient(circle at 48% 53%,#ffe1a5 0 23%,transparent 24%),linear-gradient(#7663c2,#ff906c 65%,#542c61 66%)}
+html[data-hour=night][data-scene26=auto] .orb26,html[data-scene26=moonlight] .orb26{background:radial-gradient(circle at 61% 36%,#283459 0 27%,transparent 29%),radial-gradient(circle at 50% 48%,#ffefb2 0 33%,transparent 35%),#283459}
+html[data-scene26=celebration] .orb26{background:conic-gradient(#ea94bb,#8badff,#ffd48c,#ea94bb)}
+html[data-scene26=AMOLED][data-theme]{--bg:#000;--paper:#090a0b;--ink:#fafafa;--muted:#bac5cf;--edge:#272c34;--green:#9cceff;--soft:#172337}
+.app .rail26{padding:16px;margin:14px 0;background:var(--paper);border:1px solid var(--edge);border-radius:22px}
+.app .rail26 header,.app .rail26 footer,.line26,.app .pay26 header,.app .studio26 header,.app .studio26 .row26{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:0;flex-wrap:nowrap}
+.app .rail26 header button{background:none;color:var(--green);font-weight:600;font-size:13px;padding:7px 0}
+.app .rail26>div{display:flex;gap:10px;overflow:auto;scroll-snap-type:x proximity;scrollbar-width:none;padding:14px 0}
+.app .rail26>div button{flex:0 0 min(74%,216px);scroll-snap-align:start;display:flex;align-items:flex-start;flex-direction:column;gap:6px;text-align:left;padding:14px;border:1px solid var(--edge);border-radius:18px;background:linear-gradient(135deg,var(--soft),var(--paper));white-space:normal;color:var(--ink);font-size:14px}
+.app .rail26 button b{overflow-wrap:anywhere;line-height:1.35}
+.app .rail26 strong{font-size:21px;letter-spacing:-.5px;margin-top:auto}
+.app .rail26 button span{font-weight:600;font-size:12px;color:var(--green)}
+.app .rail26 button[data-late=true] span{color:#ac3029;background:#ffe1dd;padding:3px 7px;border-radius:9px}
+.app .rail26 footer{border-top:1px solid var(--edge);padding-top:12px}
+.app .rail26 footer b{white-space:nowrap}
+.app :is(.studio26,.pay26,.rail26) small{display:block;color:var(--muted);font-size:12px;line-height:1.45}
+.app .ring26{border-radius:50%;display:grid;place-items:center;flex:none;padding:3px;background:conic-gradient(var(--green) var(--paid),var(--edge) 0)}
+.app .ring26 .gbInitial{width:35px;height:35px;display:grid;border-radius:50%;font-size:17px}
+.app .studio26{padding:0;margin:auto;width:min(480px,100%);max-width:100%;border:1px solid var(--edge);border-radius:26px;background:var(--paper);max-height:88dvh;overflow:auto;overscroll-behavior:contain;box-shadow:0 15px 55px #02091859}
+.studio26::backdrop{background:#040919a8}
+body:has(dialog.studio26[open]){overflow:hidden}
+.app .studio26>section{padding:0 18px calc(20px + env(safe-area-inset-bottom));display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.app .studio26 header{position:sticky;top:0;z-index:2;padding:13px 0;background:var(--paper);touch-action:none}
+.app .studio26 header button{border-radius:50%;min-width:39px;font-size:20px;min-height:39px;padding:3px}
+.app .studio26 :is(button,select,input:not([type=checkbox]),textarea),.app .chips26 button,.app .pay26>button{background:var(--soft);border:1px solid transparent;color:var(--green);padding:10px 12px;border-radius:14px;font-weight:600;white-space:normal;font-size:14px;min-height:42px;overflow-wrap:anywhere;min-width:0}
+.app .studio26 :is(select,input:not([type=checkbox]),textarea){display:block;width:100%;font-size:16px;color:var(--ink);background:var(--bg);margin:4px 0 9px;border-color:var(--edge)}
+.app .studio26 .prime26{background:var(--action);color:white}
+.app .studio26 .row26{padding:12px;text-align:left;border-color:var(--edge);background:var(--bg);color:var(--ink);width:100%}
+.app .studio26 .row26 b{color:var(--green);flex-shrink:0;max-width:46%}
+.app .studio26 .row26 small{font-weight:400;margin-top:3px}
+.app .sky26{background:linear-gradient(130deg,var(--ep1,#17324c),var(--ep2,#2e5692));padding:20px;color:white;border-radius:21px}
+.app .sky26 strong{font-size:29px;letter-spacing:-.8px;display:block;padding:6px 0}
+.app .sky26 small{color:white;opacity:.9}
+.app .grid26{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.app .grid26 button{background:var(--bg);color:var(--ink);border-color:var(--edge);text-align:left;padding:14px}
+.app .grid26 button span{display:block;font-size:22px;line-height:1.1;margin-bottom:8px;color:var(--green)}
+.heat26{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.app .heat26 button{font-size:13px;min-height:36px;padding:5px;background:color-mix(in srgb,#4161bb var(--shade),var(--bg));color:var(--ink);border-radius:9px}
+.app .heat26 button[aria-pressed=true]{outline:2px solid var(--green)}
+.app .line26{padding:9px 0;border-bottom:1px solid var(--edge);font-size:14px}
+.app .pay26 header{padding:13px;background:var(--soft);border-radius:16px;margin-bottom:9px}
+.app .pay26 header b{text-align:right;flex:none}
+.app .pay26 header h3{font-size:17px;overflow-wrap:anywhere}
+.app .pay26 input{font-size:23px;font-weight:650}
+.app .chips26{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.app .chips26 button{font-size:12px;padding:7px 10px;min-height:37px}
+.app :is(.pay26,.studio26,.aid26) summary{padding:10px 0;color:var(--green);cursor:pointer;font-weight:600;font-size:14px}
+.app .sheet26>button.primary{position:sticky;bottom:0;box-shadow:0 0 0 6px var(--paper)}
+.app .entryBody{cursor:pointer}
+.app .undo26{position:fixed;bottom:calc(108px + env(safe-area-inset-bottom));right:16px;z-index:98;background:var(--ink);color:var(--paper);padding:14px 18px;border-radius:22px}
+@media(max-width:600px){.app .studio26{margin:auto auto 0;border-radius:24px 24px 0 0}.app .rail26{padding:13px}.app .strip26 button:nth-child(2){font-size:25px}}
+@media(max-width:350px){.app .ring26{display:none}.app .strip26 .orb26{display:none}}
+@keyframes float26{from{opacity:.5;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){html[data-power=normal] .app :is(.studio26[open],.sheet26,.sky26){animation:float26 .21s ease-out}html[data-power=normal] .app :is(.rail26,.studio26,.strip26) button:active{scale:.975}}
+.app .calc26{display:grid;grid-template-columns:1fr 63px 1fr;gap:8px;align-items:center}
+.app .calc26>*{min-width:0}
+.app [role=button]{cursor:pointer}
+.app [role=button]:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.app .days>[role=button]{min-height:36px}
+html[data-scene26=celebration] .app .strip26 button:first-child{background:linear-gradient(125deg,#592064,#5349aa);color:white}
+html[data-scene26=celebration] .app .strip26 button:first-child small{color:#f6deff}
+html[data-scene26=AMOLED] .app .epScreen :is(.gbCard,.fundCard,.epPanel,.epStat,.tx21,.gbMonth,.dock,.epHead){background:#050505!important}
+html[data-power=normal] .app .strip26 .orb26{transition:transform .2s ease-out}
+html[data-power=normal] .app .strip26 button:active .orb26{transform:rotate(-12deg) scale(.87)}
+.app .studio26 input[type=checkbox]{width:18px;vertical-align:middle}
+.app .studio26 header h3{margin:0}
+.app .studio26 :is(button,summary):focus-visible{outline:2px solid var(--green);outline-offset:2px}
