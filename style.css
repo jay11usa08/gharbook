@@ -920,3 +920,47 @@ html[data-thumb=yes] .app .epHome{padding-bottom:65px}
 .app .dream30 .gaRide>g:last-child>path:first-child{opacity:1}
 .app .epHome .quick30 button:first-child span{font-size:14px}
 html[data-thumb=yes] .app .quick30{bottom:calc(91px + env(safe-area-inset-bottom))}
+
+.epHome .epCards .epHero0{background:#182b5d!important;isolation:isolate;position:relative;overflow:hidden;border-radius:24px!important;color:white!important}
+.epHero0 .night40{position:absolute!important;inset:0;width:100%!important;height:100%!important;z-index:-1;pointer-events:none}
+.epHero0 .epSplit{background:#0a183c73!important;border:1px solid #ffffff1c;padding:10px 9px!important;border-radius:15px!important}
+.epHome .epHero0 .hero21{font-size:clamp(26px,8vw,38px)!important;letter-spacing:-1px;max-width:74%;text-shadow:0 1px 6px #0f2054}
+.epHero0>small{font-size:11px!important;max-width:57%;line-height:1.2;display:block}
+.epHero0:before,.epHero0:after{display:none!important}
+.epHome .epAside .quick30{display:grid;grid-template-columns:1.1fr 1.15fr .82fr;gap:6px;margin:0}
+.epHome .quick30 button{font-size:12px!important;padding:9px 2px!important;white-space:normal}
+.epHome .epShort i{border-radius:17px!important}
+.epHome .epPanel,.pulse40{border-radius:22px!important;padding:16px!important;border:1px solid #7b94c627;background:#fff;color:#162746;box-shadow:0 5px 18px #0d1b4010}
+[data-theme=dark] .epHome .epPanel,[data-theme=dark] .pulse40{background:linear-gradient(135deg,#172644,#101b32)!important;color:#edf4ff}
+.pulse40,.security40,.plan40,.break40,.gate40 form{display:grid;gap:12px;min-width:0}
+.pulse40{margin:0 0 16px;grid-column:1/-1}
+.head40,.pulse40 .room40{display:flex!important;justify-content:space-between;align-items:center;gap:10px;min-width:0;overflow-wrap:anywhere}
+.head40>b:last-child{text-align:right;max-width:59%}
+.pulse40 button{background:none;border:0;color:inherit;padding:0;min-width:0;box-shadow:none}
+.pulse40 .head40 b{font-size:17px}.pulse40 .head40 button{font-size:13px;color:#4569bd}
+[data-theme=dark] .pulse40 .head40 button{color:#baceff}
+.bars40,.legend40{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.bars40 button,.legend40 button{display:grid;gap:5px;justify-items:center;font-size:12px;padding:6px 0;border-radius:11px}
+.bars40 button[aria-pressed=true]{background:#7893ff24;box-shadow:inset 0 0 0 1px #859dff50;font-weight:bold}
+.bars40 span{display:flex;align-items:flex-end;height:56px;gap:3px}
+.bars40 i,.legend40 small:before{width:9px;display:block;background:#6288f7;border-radius:4px;transition:height .32s;min-width:0;padding:0;min-height:0}
+.bars40 i+i,.legend40 button+button small:before{background:#fd9377}
+.legend40{grid-template-columns:1fr 1fr}.legend40 button{justify-content:start;justify-items:start;text-align:left;padding:0 6px;overflow-wrap:anywhere}.legend40 strong{font-size:17px}
+.legend40 small:before{content:"";display:inline-block;height:9px;margin-right:6px}
+.pulse40 .room40{background:#7893ff1c;text-align:left;border-radius:14px;padding:12px;width:100%;font-size:14px}
+.room40 small,.shield40 small{display:block;font-size:11px;margin-top:3px;opacity:.83}
+.room40 b{font-size:16px;max-width:48%}.break40,.security40 .head40,.plan40 .head40{font-size:13px}.break40 button{min-height:40px;background:#7394ef1f;padding:7px}
+.security40{padding-bottom:12px}.shield40{display:flex;align-items:center;gap:14px;padding:16px;border-radius:18px;background:linear-gradient(115deg,#213273,#445baa);color:white}
+.shield40 b{font-size:18px}.shield40 small{color:white!important}.security40 .head40{border-bottom:1px solid #8a97ac29;padding:6px 0}
+.security40 details>button{margin-top:6px}.security40 summary{cursor:pointer;padding:9px 0}.security40 p:empty{display:none}
+.box30 progress{accent-color:#799fff;width:100%}
+.gate40{border:1px solid #8591bb50;border-radius:20px;width:min(340px,90vw);padding:22px;position:fixed;margin:auto;background:#152341;color:white}
+.gate40::backdrop{background:#01091ece}.gate40 button,.gate40 input{background:#28437a;color:white;padding:12px;border-radius:12px;border:0;width:100%}
+@keyframes rise40{0%{opacity:.1;transform:translateY(5px)}50%{opacity:.8}100%{opacity:0;transform:translate(3px,-5px)}}
+@media(prefers-reduced-motion:no-preference){.smoke40{animation:rise40 3s ease-in-out 2}}
+html[data-black40=on][data-theme=dark] :is(body,#root,main,header,.epHome){background:#000!important}
+html[data-black40=on][data-theme=dark] :is(.epPanel,.pulse40,article,.strip26 button){background:#0a0c10!important}
+html[data-lite40=on] *,html[data-lite40=on] *:before,html[data-lite40=on] *:after{transition:none!important;animation:none!important;backdrop-filter:none!important;scroll-behavior:auto!important}
+@media(max-width:365px){.epHome .epHero0 .hero21{font-size:24px!important}.epHero0>small{font-size:10px!important}.pulse40{padding:12px!important}.epHome .quick30 button{font-size:11px!important}}
+.epHome .epAside .quick30{margin-bottom:12px!important}.epHero0 .epCap{position:relative;z-index:1}
+@media(min-width:760px){.epHome .epAside .quick30{margin-bottom:0!important}.epHome .pulse40{max-width:100%}}
