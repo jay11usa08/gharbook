@@ -707,3 +707,39 @@ body:has(.story20) .story20 p{margin:4px}
 .app .epHead .logo{color:var(--ink)}.app .epHead .logo img{width:39px;height:39px;background:white;box-shadow:0 2px 6px #0001}.logo img,.epSplash img{background:white;border-radius:24%}.app .epScreen .epHead{padding-inline:0}
 .login .art{background:#fff;color:#30251f}.login .art .logo,.login .art h1,.login .art h1 em{color:#30251f}.login .art>img{width:65%;max-width:312px;align-self:center;margin:auto;object-fit:contain;mask-image:none}.login .art .logo img{width:42px;height:42px}.epSplash img{background:white;box-shadow:0 4px 16px #1f14221a}
 @media(max-width:760px){.login .art>img{position:absolute;right:3%;bottom:6%;width:43%;height:75%;mask-image:none}.login .art h1{max-width:53%;font-size:clamp(19px,5.2vw,25px)}}
+html[data-quality=balanced] .sky17,html[data-quality=low] .sky17{display:none}
+html:is([data-rest=yes],[data-scroll=yes]) .app :is(.sky17 i,.epHero:before,.epHero:after,.money16,.epDonut:after,.epDonut:before,.epDonut i,.exchange16,.exchange16 *,.pulse16,.pulse16 *,.kit17 *,.room20 svg,.room20 i,.ga *,.flow17 svg,.tank17:after,.epBell b){animation-play-state:paused!important}
+html[data-rest=yes] .app :is(.epDonut,.vTiles,.ga,.kit17,.mini16,.gbProgress,.pet19,.flow17,.epBell,.tank17,.sky17) *{animation-play-state:paused!important}
+html[data-quality=balanced] .app :is(.epHead,.dock,.vNav,.epPanel,.epStat,.epForecast,.vTiles button,.menu,.gxHome,.fundCard,.gbCard,.shade,.mobileMenu article){backdrop-filter:none!important}
+html[data-quality=balanced] .app .epScreen .epHead{background:var(--bg)}
+html[data-quality=balanced] .app .epScreen .dock{background:var(--paper)}
+html[data-quality=balanced] .app .epScreen :is(.epHero,.epPanel,.gbCard,.fundCard,.tx21){box-shadow:0 3px 12px #0000000c}
+html[data-quality=balanced] .app :is(.mini16,.kit17){filter:none}
+html[data-quality=balanced] .app .pet19 .kit17{filter:var(--coat)}
+html[data-quality=balanced] .app .epHero[aria-hidden=true] .mini16 *{animation:none!important}
+html[data-power=low] .app :is(.epHero,.epPanel,.dock,.epStat,.tx21){box-shadow:none!important}
+html[data-power=low] .app .epHero{transform:none!important}
+.app .epScreen .epHead{padding-block:5px;transition:background-color .15s}
+.app .epHead .logo img,.app .logo img,.epSplash img{background:#00624f;box-shadow:none}
+.app .epHead .logo{letter-spacing:-.8px;font-size:22px}
+.app .epHead .epControls{gap:8px}
+.app .epScreen .epShort button{line-height:1.3;letter-spacing:-.18px;gap:6px;min-width:0}
+.app .epScreen .epShort button i{border-radius:17px}
+.app .tx21,.app .epPanel,.app .epStat{border-radius:20px}
+.app .tx21 header button,.app .epPanel .epLine button{min-height:38px;font-weight:700}
+.app .txTabs21 button{font-size:13px;font-weight:650}
+.app .epScreen .epHero .epSplit button{gap:2px}
+.app .epEvent:first-of-type i{border:none!important}
+.app .epEvent small,.app .entryBody small{line-height:1.44}
+.app .epScreen .epEvent{padding-block:8px}
+.app .epScreen .epPanel{padding:13px 15px}
+.app .epScreen .tx21{padding:12px 15px;margin-top:12px}
+.app .tx21 .entry{gap:9px}
+.app .rows23 .entry,.app .gbCards .gbCard,.app .fundCard{content-visibility:auto;contain-intrinsic-size:auto 78px}
+.app .gbCards .gbCard,.app .fundCard{contain-intrinsic-size:auto 330px}
+.app .next23{margin:14px 0;width:100%;color:var(--green);background:var(--soft);border-radius:16px}
+.app .note23{display:block;margin:9px 0;line-height:1.5;color:var(--muted)}
+.login .art>img{border-radius:24%;max-width:224px}
+@media(max-width:760px){.login .art>img{width:auto;height:71%;inset:auto 6% 14% auto;aspect-ratio:1}.app .epScreen .epShort{display:grid;grid-template-columns:1fr 1fr 1fr 1.25fr;gap:4px}.app .epScreen .epShort button{font-size:clamp(10px,3.05vw,13px);white-space:nowrap}.app .epScreen .epHero .epSplit b{font-size:clamp(14px,4.1vw,18px)}.app .epScreen .epHero .epSplit{margin-top:12px;padding-top:9px}.app .epScreen .epHead{padding-inline:0}.app .epScreen .epHero{padding:16px 17px 13px}}
+@media(max-width:360px){.app .epScreen .tx21,.app .epScreen .epPanel{padding:11px}.app .txTabs21 button{font-size:11px}.app .epHead .logo{font-size:19px}.app .epHead .epControls{gap:4px}}
+html:is([data-rest=yes],[data-scroll=yes]) .epControls .epAvatar,html:is([data-rest=yes],[data-scroll=yes]) .epStat .epDonut span::after{animation-play-state:paused!important}
