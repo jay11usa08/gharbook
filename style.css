@@ -743,3 +743,33 @@ html[data-power=low] .app .epHero{transform:none!important}
 @media(max-width:760px){.login .art>img{width:auto;height:71%;inset:auto 6% 14% auto;aspect-ratio:1}.app .epScreen .epShort{display:grid;grid-template-columns:1fr 1fr 1fr 1.25fr;gap:4px}.app .epScreen .epShort button{font-size:clamp(10px,3.05vw,13px);white-space:nowrap}.app .epScreen .epHero .epSplit b{font-size:clamp(14px,4.1vw,18px)}.app .epScreen .epHero .epSplit{margin-top:12px;padding-top:9px}.app .epScreen .epHead{padding-inline:0}.app .epScreen .epHero{padding:16px 17px 13px}}
 @media(max-width:360px){.app .epScreen .tx21,.app .epScreen .epPanel{padding:11px}.app .txTabs21 button{font-size:11px}.app .epHead .logo{font-size:19px}.app .epHead .epControls{gap:4px}}
 html:is([data-rest=yes],[data-scroll=yes]) .epControls .epAvatar,html:is([data-rest=yes],[data-scroll=yes]) .epStat .epDonut span::after{animation-play-state:paused!important}
+html[data-palette="Night Sky"]{--bg:#f1f4fd;--paper:#fff;--green:#3959be;--soft:#e4ebff;--ink:#112349;--edge:#d9e2f4;--muted:#506483;--ep1:#142754;--ep2:#4d58bd;--action:#4055bb}
+html[data-palette="Night Sky"][data-theme=dark]{--bg:#080f21;--paper:#121e36;--ink:#f3f6ff;--edge:#253555;--muted:#aec1de;--soft:#233660;--green:#a4c6ff;--ep1:#152b5c;--ep2:#5153b1;--action:#465ec6}
+html[data-palette="Night Sky"] .app :is(.gbTotal,.fundBanner,.epScreen .epHero0){
+ background:radial-gradient(circle at 56% 14%,#fff9 1px,transparent 1.6px),radial-gradient(circle at 91% 40%,#fffb 1px,transparent 1.7px),radial-gradient(circle at 70% 23%,#fffd 1.2px,transparent 1.8px),radial-gradient(ellipse at 100% 90%,#877aff62,transparent 57%),linear-gradient(118deg,#132a59,#344d9a 70%,#464597)!important;color:white}
+html[data-palette="Night Sky"] .app .epScreen .epShort button i{background:var(--soft);color:var(--green);box-shadow:inset 0 1px 0 #ffffff25}
+html[data-palette="Night Sky"] .app .epScreen .epShort button:nth-child(1) i{background:#d7f8ec;color:#08694e}
+html[data-palette="Night Sky"] .app .epScreen .epShort button:nth-child(2) i{background:#ffe1dc;color:#a13835}
+html[data-palette="Night Sky"] .app .epScreen .epShort button:nth-child(4) i{background:#eae1ff;color:#6445a0}
+html[data-palette="Night Sky"] .app .fundCard progress::-webkit-progress-value{background:linear-gradient(90deg,#7b88ff,#65cafa)}
+html[data-palette="Night Sky"] .app .epScreen :is(.gbCard,.fundCard,.epPanel,.epStat,.tx21,.gbMonth){background:linear-gradient(154deg,color-mix(in srgb,var(--paper) 93%,#8a9dff),var(--paper) 48%);border:1px solid var(--edge);box-shadow:inset 0 1px #ffffff0c,0 5px 14px #030a260a}
+html[data-palette="Night Sky"] .app .epScreen .dock{border:1px solid var(--edge);background:var(--paper);box-shadow:0 6px 21px #01092630}
+.app .epScreen .epHero .epSplit button+button{border-radius:0;border-left:1px solid #ffffff30;padding-left:clamp(5px,2vw,12px)}
+.app .epScreen :is(.epHero strong,.gbTotal,.fundBanner,.entry,.gbPair,.tx21){font-variant-numeric:tabular-nums}
+.app .epScreen .epHero strong{letter-spacing:-.035em}
+.app .epScreen :is(.epEvent,.entry,.gbNext,.fundLine){overflow-wrap:anywhere}
+.app .epScreen :is(.gbCard,.fundCard,.epPanel,.tx21,.gbMonth){border-radius:22px}
+.app .logo img,.app .epHead .logo img,.epSplash img{background:#091a3b}
+.logo{position:relative}
+@keyframes star25{0%,100%{opacity:0;transform:scale(.25) rotate(-20deg)}42%{opacity:1;transform:scale(1.12) rotate(12deg)}}
+@keyframes smoke25{0%{opacity:0;transform:translateY(2px) scale(.45)}35%{opacity:.85}100%{opacity:0;transform:translate(3px,-6px) scale(1.15)}}
+@keyframes fill25{from{transform:scaleX(.04)}to{transform:scaleX(1)}}
+@keyframes lift25{from{opacity:.4;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+html[data-power=normal] .epHead .logo::before,html[data-power=normal] .epHead .logo::after{content:"";position:absolute;z-index:1;pointer-events:none;background:#fff4b7;left:3px;top:2px;width:10px;height:10px;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%);animation:star25 1.2s ease-in-out both}
+html[data-power=normal] .epHead .logo::after{left:27px;top:2px;width:4px;height:5px;clip-path:none;border-radius:50%;background:white;animation:smoke25 1.35s ease-out both}
+html[data-power=normal] .app .epScreen :is(.gbCard .gbTrack>div,.fundCard progress){transform-origin:left;animation:fill25 .54s cubic-bezier(.22,.7,.23,1)}
+html[data-power=normal] .app .epScreen :is(.tx21 .entry:nth-child(-n+4),.gbMonth,.fundBanner,.epEvent:nth-child(-n+4)){animation:lift25 .24s ease-out}
+html[data-power=normal] .app .epScreen :is(.epShort button i,.epSplit button,.epEvent,.txTabs21 button,.fundButtons button,.gbNext button,.primary){transition:scale .13s ease-out,background-color .16s}
+html[data-power=normal] .app .epScreen :is(.epShort button:active i,.epSplit button:active,.epEvent:active,.txTabs21 button:active,.fundButtons button:active,.gbNext button:active,.primary:active){scale:.96}
+}
