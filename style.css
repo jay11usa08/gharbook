@@ -1074,3 +1074,107 @@ html[data-aurora] .app .epHero0 .buddy50:active{transform:scale(.92)}
 [data-surface=light] .app .epHome .pulse40 .head40 button{color:var(--green)!important}
 html[data-aurora] .app .island20{border:1px solid #ffffff24;color:#f4f6ff;background:#0d1226;box-shadow:0 10px 28px #070e292b}
 html[data-aurora] .app .widget50.Large .epProgress{padding:12px}
+
+/* Use available space in the dashboard, including the Android wide viewport fallback. */
+.app .widgets50{grid-template-columns:repeat(auto-fit,minmax(min(100%,435px),1fr));align-items:start;gap:16px}
+.app .widget50{width:100%;min-width:0;max-width:100%;container-type:inline-size}
+.app .widgets50>.widget50:is(.Large,:last-child,:has(.tx21)){grid-column:1/-1}
+.app .epHome .epProgress{margin:0;gap:12px}
+.app .epHome .epProgress .epStat{min-width:0;width:100%;overflow-wrap:normal;line-height:1.35}
+.app .epHome .epStatTop{min-width:0;gap:4px;text-align:left;line-height:1.3}
+.app .epHome .epStatTop svg{flex:0 0 15px}
+.app .epStat .epDonut{max-width:100%;aspect-ratio:1;height:auto;flex:none}
+.app .epHome .epStat .epDonut span{width:78%;height:auto;aspect-ratio:1}
+.app .epHome .epStat small{overflow-wrap:normal}
+.app .widget50 .epSection{margin:0 0 10px}
+.app .epHome .epForecast{margin:0;min-width:0;gap:10px;overflow-wrap:normal}
+.app .epHome .epForecast>b,.app .epHome .epEvent>b{max-width:none;font-variant-numeric:tabular-nums}
+.app .epHome .pulse40{gap:14px;margin:0;grid-template-columns:minmax(0,1fr)}
+.app .pulse40 .bars40{width:100%;gap:3px;grid-template-columns:repeat(6,minmax(0,1fr))}
+.app .pulse40 .bars40 button{min-width:0;justify-content:center;white-space:nowrap;line-height:1.45}
+.app .pulse40 .legend40{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.app .pulse40 .legend40 button{padding:0;min-width:0;align-content:start;grid-template-columns:minmax(0,1fr);overflow-wrap:normal}
+.app .pulse40 .legend40 small{line-height:1.35}
+.app .pulse40 .room40{flex-wrap:wrap;gap:8px;overflow-wrap:normal}
+.app .pulse40 .room40>span{flex:1 1 130px}
+.app .pulse40 .room40>b{flex:0 0 auto;white-space:nowrap;max-width:100%;margin-left:auto}
+.app .pulse40 .break40 .head40{flex-wrap:wrap;overflow-wrap:normal}
+.app .pulse40 .break40 b{margin-left:auto;white-space:nowrap;max-width:100%}
+.app .meters17{grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr))}
+.app .meters17 .dial17{max-width:100%}
+.app .epHome .widget50 .epStat strong,.app .epHome .legend40 strong{letter-spacing:-.45px;font-variant-numeric:tabular-nums}
+.app .epHome .epPanel{margin-bottom:0}
+.app .epHome .epRow{margin:0 0 16px}
+.app .epHome .epAside .quick30{margin-bottom:12px!important}
+.app .epHome .entryBody{min-width:0}
+.app .epHome .entryBody strong{white-space:normal;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.app .entry>b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.app .gbCard,.app .gbStrip,.app .gbNext,.app .fundCard,.app .vStack,.app .epHome,.app .epHome .epPanel,.app .epHome .tx21,.app .studio26 :is(form,section,div,label,select,input){min-width:0}
+.app .epHome .epForecast>div,.app .epHome .epEvent>div{overflow-wrap:break-word}
+.app .epHome .epForecast small{line-height:1.4}
+@container (max-width:535px){
+ .app .epHome .epProgress .epStat{display:flex;flex-direction:column;align-items:stretch;padding:14px}
+ .app .epHome .epStat strong{font-size:20px}
+ .app .epHome .epStat .epBars,.app .epHome .epStat .epDonut{height:76px;max-width:100%}
+ .app .epHome .epStat .epDonut{width:76px}
+ .app .epHome .epStatTop{font-size:14px}
+ .app .widget50.Large .epProgress{padding:0!important}
+}
+@container (max-width:340px){
+ .app .epHome .epProgress{gap:9px}
+ .app .epHome .epProgress .epStat{padding:12px 10px}
+ .app .epHome .epStatTop{font-size:13px;letter-spacing:-.25px}
+ .app .epHome .epStat small{font-size:12px}
+ .app .epHome .epStat strong{font-size:18px}
+ .app .epHome .epForecast{padding:13px 11px;gap:7px;font-size:14px}
+ .app .epHome .epForecast>i{display:none}
+ .app .epHome .widget50 .epForecast small{font-size:12px}
+ .app .epHome .bars40 button{font-size:11px}
+ .app .epHome .legend40 small{font-size:11.5px}
+ .app .epHome .legend40 strong{font-size:15px}
+ .app .epHome .pulse40 .room40{padding:10px}
+ .app .epHome .pulse40 .room40>b{font-size:15px}
+ .app .epHome .widget50 .pulse40,.app .epHome .widget50 .tx21{padding:12px!important}
+}
+@container (max-width:290px){
+ .app .epHome .epStatTop svg{display:none}
+ .app .epHome .widget50 .legend40 strong{font-size:14px}
+ .app .epHome .epProgress .epStat{padding:12px 9px}
+ .app .epHome .legend40 button{display:flex;flex-direction:column;align-items:flex-start}
+ .app .epHome .legend40 {grid-template-columns:minmax(0,1fr)}
+ .app .epHome .pulse40 .legend40 button{flex-direction:row;justify-content:space-between;align-items:center;flex-wrap:wrap}
+ .app .epHome .bars40{gap:1px}
+}
+@container (max-width:240px){.app .epHome .epProgress{grid-template-columns:1fr}}
+html[data-phone] .app .widgets50{grid-template-columns:minmax(0,1fr)}
+html[data-phone] .app .epHome .epRow{display:block}
+html[data-phone] .app .meters17{grid-template-columns:repeat(2,minmax(0,1fr))}
+html[data-phone] .app .studio26,html[data-phone] .app .installGuide,html[data-phone] .app .epScreen .mobileMenu article,html[data-phone] .app .modal{max-height:calc(90vh / var(--phone-scale));max-height:calc(90dvh / var(--phone-scale));max-width:100%;overflow-y:auto;overscroll-behavior:contain}
+html[data-phone] .app .studio26{margin:auto auto 0}
+html[data-phone][data-thumb=yes] .app .studio26{max-height:calc(69dvh / var(--phone-scale))}
+html[data-phone] .app .epHome .epHero0 .hero21{font-size:31px!important}
+html[data-phone] .app .epHero0 button.buddy50{width:24%!important;right:19%}
+html[data-phone] .app .epScreen .mobileMenu{align-items:end}
+html[data-phone] .app .epScreen .picker{max-width:61%}
+html[data-phone] .app .storyPanel50 strong{font-size:29px}
+html{scroll-padding-block:80px calc(110px + env(safe-area-inset-bottom))}
+@media(max-width:760px){
+ .app .epScreen{padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+ .app .epScreen .epHead{padding-block:9px}
+ .app .epScreen .epHome .epAside{min-width:0}
+ .app .epHome .epRow{display:block}
+ .app .epScreen .epHome .epShort{gap:6px}
+}
+html[data-phone] .app .epScreen{padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+html[data-reach=on] .app .epScreen{padding-bottom:calc(180px + env(safe-area-inset-bottom))}
+@media(max-width:370px){.app .meters17{grid-template-columns:repeat(2,minmax(0,1fr))}.app .epHome .quick30 button{gap:3px!important;font-size:11px!important}}
+@media(max-width:480px){
+ html[data-aurora] body .app .epScreen{padding-inline:0!important}
+ .app .exchange16{gap:6px;overflow:hidden}
+}
+@media(max-width:350px){
+ .app .epScreen .epHead .logo{font-size:17px;gap:4px}
+ .app .epScreen .epHead .logo img{width:32px;height:32px}
+ .app .epScreen .epHead{gap:4px}
+}
+@keyframes page19{from{opacity:.45}to{opacity:1}}
