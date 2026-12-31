@@ -860,3 +860,63 @@ html[data-power=normal] .app .strip26 button:active .orb26{transform:rotate(-12d
 .install27 small[role=status]{grid-column:1/-1;line-height:1.5;text-align:center}
 .install27 :is(button,a):active{opacity:.82}
 .epChoices .install27 button[aria-label]::after{content:none}
+
+.app .epHome{display:flex;flex-direction:column}
+.epHome>.strip26{order:-1}
+.app .quick30{display:flex;gap:6px;align-items:center;margin:-3px 0 13px}
+.app .quick30 button,.app .jump30,.app .up30 button{font-size:clamp(11px,3.2vw,14px);background:var(--soft);color:var(--green);border-radius:14px;min-height:40px;padding:8px;flex:1 1 auto;font-weight:650}
+.app .quick30 button:first-child,.app .jump30{background:linear-gradient(122deg,var(--ep1,#153859),var(--ep2,#344cb0));color:white}
+.app .jump30{width:100%;margin:0 0 12px;font-size:14px;min-height:47px}
+.app .up30{color:var(--ink);background:var(--paper);border:1px solid var(--edge);padding:12px;display:flex;align-items:center;flex-wrap:wrap;gap:8px;border-radius:16px}
+html[data-palette="Night Sky"][data-hour=morning][data-scene26=auto] .app .epHome .epScreenCard,.app .epHome .epHero0{isolation:isolate}
+html[data-palette="Night Sky"][data-hour=morning][data-scene26=auto] .app .epHome .epHero0,html[data-scene26=sunrise] .app .epHome .epHero0{background:radial-gradient(ellipse at 97% 7%,#c17e6a,transparent 47%),linear-gradient(115deg,#142f5f,#5352a2)!important}
+html[data-palette="Night Sky"][data-hour=evening][data-scene26=auto] .app .epHome .epHero0{background:radial-gradient(ellipse at 96% 10%,#c56270,transparent 53%),linear-gradient(120deg,#172453,#682f69)!important}
+html[data-scene26=moonlight] .app .epHome .epHero0{background:radial-gradient(ellipse at 84% 10%,#416aa9,transparent 58%),linear-gradient(120deg,#10234c,#261951)!important}
+.app .epHome .epHero{border:1px solid #ffffff22;box-shadow:inset 0 1px 0 #ffffff36,inset 0 -10px 30px #03071f1c!important}
+.app .epHome .epHero0 .epSplit{background:#09122b33;border-radius:14px;padding:7px 9px;border-top:1px solid #ffffff22}
+.app .epHome .epHero0 .epSplit button{min-width:0;overflow-wrap:anywhere}
+.app .epScreen .epEvent,.app .entry{min-height:49px}
+.app .studio26 .next30 button:first-child{background:linear-gradient(130deg,#2d4699,#6750ba);color:#fff}
+.app .studio26 .next30 button:first-child span{color:white}
+.app .studio26 .next30 button:last-child{grid-column:1/-1;display:flex;align-items:center;gap:12px}
+.app .studio26 h4{margin:6px 0;font-size:16px}
+.app .studio26 .next30 button:last-child span{margin:0}
+.app .studio26 .box30{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;padding:14px;border-radius:16px;background:var(--bg);border:1px solid var(--edge)}
+.app .studio26 button[aria-pressed=true]{outline:2px solid var(--green)}
+.app .studio26 .avatar30{width:78px;height:78px;object-fit:cover;border-radius:50%}
+.app .studio26 input[type=range]{padding:0;min-height:32px;accent-color:var(--green)}
+.stack30{display:flex;gap:2px;height:9px;overflow:hidden;border-radius:6px;margin:10px 0}
+.stack30 i{background:#f8a289}.stack30 i:nth-child(2){background:#ffda95}.stack30 i:nth-child(3){background:#91b7ff}.stack30 i:nth-child(4){background:#6ae2bb}
+.members30{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.members30>div{height:108px;width:108px;border-radius:50%;display:grid;place-items:center}
+.members30>div:after{content:"";width:75%;height:75%;border-radius:50%;background:var(--paper)}
+.members30 i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.members30 section{font-size:14px;line-height:1.9}
+.weight30{padding:12px;display:flex;overflow:auto;background:var(--bg);border-radius:16px;gap:12px}
+.weight30 div{min-width:46px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;font-size:13px}
+.weight30 i{width:14px;background:linear-gradient(var(--green),var(--ep2));border-radius:12px}
+.app .paints30{display:flex;gap:7px;align-items:center;padding:6px 0}
+.app .paints30 button{min-height:0;width:27px;height:27px;border-radius:50%;border:2px solid var(--paper);padding:0}
+.app .paints30 button[aria-pressed=true]{outline:2px solid var(--green)}
+.app .paints30 small{margin-left:auto}
+.app .dream30 .gaRide>g:last-child>path{opacity:var(--frame30)}
+.app .dream30 .gaRide>g:last-child>path:nth-child(n+4){opacity:var(--engine30)}
+.app .dream30 .gaRide>g:last-child>path:nth-child(n+11){opacity:var(--tank30)}
+.app .dream30 details{margin:5px 0}
+.app .dream30 input{width:100%;accent-color:var(--green)}
+.app .win30>b{color:var(--green)}
+.toast30{position:fixed;z-index:99;top:calc(12px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);white-space:nowrap;border-radius:40px;padding:12px 22px;background:#090f21;color:#fff;border:1px solid #ffffff39;box-shadow:0 6px 18px #0003;font-size:14px;font-weight:650;pointer-events:none}
+html[data-thumb=yes] .app .quick30{position:fixed;bottom:calc(86px + env(safe-area-inset-bottom));left:12px;right:12px;max-width:450px;margin:auto;background:var(--paper);padding:5px;border:1px solid var(--edge);border-radius:18px;z-index:6}
+html[data-thumb=yes] .app .studio26{max-height:69dvh;margin:auto auto 0}
+html[data-thumb=yes] .app .epHome{padding-bottom:65px}
+@keyframes alert30{from{opacity:0;translate:0 -12px}to{opacity:1;translate:none}}
+@keyframes entry30{0%{opacity:.1;scale:.93}to{opacity:1;scale:1}}
+@media(prefers-reduced-motion:no-preference){.epSplash img,html[data-power=normal] .toast30,html[data-power=normal] .studio26 .sky26 strong{animation:alert30 .28s ease-out}html[data-power=normal] .win30 .ga{animation:entry30 .7s ease-out}}
+.skyline30{position:absolute;inset:auto 0 0;pointer-events:none;width:100%;height:62%;color:#fff;z-index:-1}
+@media(prefers-reduced-motion:no-preference){html[data-rest=no][data-power=normal] .skyline30{animation:wave30 2.8s ease-out both}}
+@keyframes wave30{from{transform:translateY(6px) scaleX(1.05)}to{transform:none}}
+.app .studio26 input[type=file]{font-size:12px}
+.app .dream30 .gaRide>g:last-child>path[fill^="url"]{opacity:max(.58,var(--tank30))}
+.app .dream30 .gaRide>g:last-child>path:first-child{opacity:1}
+.app .epHome .quick30 button:first-child span{font-size:14px}
+html[data-thumb=yes] .app .quick30{bottom:calc(91px + env(safe-area-inset-bottom))}
