@@ -1338,3 +1338,7 @@ html:not([data-power=low],[data-lite40=on],[data-effects="Battery Saver"],[data-
 html:not([data-power=low],[data-lite40=on],[data-effects="Battery Saver"],[data-effects=Minimal]) .year60 i{animation:grow60 .5s ease-out}
 }
 @media(max-width:360px){.app .hub60 .lead60{padding:11px;gap:7px;grid-template-columns:44px minmax(0,1fr) 17px}.app .cat60 svg.mascot50{width:41px}.app .panel60{padding:10px}}
+
+.loading19>div>p[role=status]{padding:24px;text-align:center;font-weight:600}
+.loading19 p button,main[role=alert]>button{display:block;margin:14px auto;padding:12px 20px;border-radius:16px;background:#5243c6;color:white}
+@media(prefers-reduced-motion:reduce){.loading19>div,.loading19>div:last-child:after,.shade,.gxTools .shade>*{animation:none!important;transition:none!important}}
