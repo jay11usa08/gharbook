@@ -7,8 +7,8 @@ self.addEventListener('fetch',e=>{
 })
 
 // Only public, versioned assets. Keep sign-in, API traffic and financial data out of Cache Storage.
-const cache61='gharbook-ui-61'
-const assets61=new Set(['app.js?v=61','style.css?v=61','launch.js?v=7','icon-512.png?v=26','gharbook.svg?v=26'].map(p=>new URL(p,self.registration.scope).href))
+const cache61='gharbook-ui-70'
+const assets61=new Set(['app.js?v=70','style.css?v=70','launch.js?v=7','icon-512.png?v=26','gharbook.svg?v=26'].map(p=>new URL(p,self.registration.scope).href))
 self.addEventListener('fetch',event=>{
  const req=event.request
  if(req.method!=='GET'||!assets61.has(req.url)||req.headers.has('authorization')||req.headers.has('range'))return

@@ -1342,3 +1342,63 @@ html:not([data-power=low],[data-lite40=on],[data-effects="Battery Saver"],[data-
 .loading19>div>p[role=status]{padding:24px;text-align:center;font-weight:600}
 .loading19 p button,main[role=alert]>button{display:block;margin:14px auto;padding:12px 20px;border-radius:16px;background:#5243c6;color:white}
 @media(prefers-reduced-motion:reduce){.loading19>div,.loading19>div:last-child:after,.shade,.gxTools .shade>*{animation:none!important;transition:none!important}}
+
+.app .space70{margin:0 0 16px;min-width:0;grid-column:1/-1;border:1px solid var(--edge);background:linear-gradient(145deg,var(--soft),var(--paper) 145px);border-radius:21px;padding:13px;color:var(--ink);overflow-wrap:anywhere;container-type:inline-size}
+.app .space70 button,.app .check70 button{padding:10px 12px;min-height:39px;height:auto;white-space:normal;line-height:1.3;background:var(--soft);color:var(--green);border-radius:13px;font-size:14px;min-width:0}
+.app .space70 button[aria-pressed=true],.app .space70 button.primary{background:var(--action);color:white}
+.app .orbit70,.app .orbit70>button:first-child,.app .chips70,.app .tabs70{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.app .orbit70{justify-content:space-between;margin:1px 0 12px}
+.app .orbit70>button:first-child{background:none;padding:0;flex:1;flex-wrap:nowrap;text-align:left;color:var(--ink)}
+.app .orbit70>button:last-child{background:var(--paper);border:1px solid var(--edge);font-weight:650}
+.app .space70 .pet70{flex:0 0 50px;display:grid;border-radius:50%;background:var(--paper);aspect-ratio:1;align-items:center}
+.app .pet70 .mascot50{width:50px;height:auto;inset:auto;position:static}
+.app .space70 small,.app .check70 small,.app .badge70 small{display:block;line-height:1.45;color:var(--muted);font-size:13px;font-weight:450}
+.app .orbit70 button small{font-size:10px;font-weight:700;letter-spacing:1.3px;color:var(--green)}
+.app .orbit70 b{display:block;font-size:16px;letter-spacing:-.4px;margin-top:2px}
+.app .chips70 button,.app .tabs70 button{flex:1 0 auto;font-size:12px;font-weight:600;padding:8px 9px;max-width:100%}
+.app .space70>.chips70 button{background:var(--bg);color:var(--ink);min-height:36px}
+.app .space70>.chips70 button[aria-pressed=true]{box-shadow:inset 0 0 0 1px var(--green);color:var(--green)}
+.app .inner70{margin-top:12px;border-top:1px solid var(--edge)}
+.app .inner70>.row60{padding:10px 0;font-size:18px}
+.app .inner70>.row60 button{font-size:20px;width:38px;line-height:1;padding:6px}
+.app .space70 :is(h3,h4,p){margin:0;line-height:1.45}
+.app .pane70,.app .space70 form,.app .space70 label,.app .loan70,.app .check70 label{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);min-width:0}
+.app .space70 label,.app .check70 label{font-size:13px;color:var(--muted);align-content:end;gap:5px}
+.app .space70 :is(input,select),.app .check70 input{font-size:16px;color:var(--ink);background:var(--bg);padding:10px;box-sizing:border-box;border-radius:12px;border:1px solid var(--edge);width:100%;min-width:0}
+.app .space70 label.tick70{display:flex;align-items:center;gap:8px}
+.app .tick70 input{width:18px;height:18px;flex:none;accent-color:var(--green)}
+.app .space70 :is(.talk70,.loan70){border-radius:15px;padding:13px;background:var(--bg)}
+.app .talk70 p{font-size:15px;margin-top:6px}
+.app .space70 .sky70{background:radial-gradient(ellipse at 100% 0,#55459a,transparent 80%),#121b38;color:#fff;padding:16px;border-radius:17px;font-size:13px}
+.app .space70 .sky70 small{color:#d8d7ff}
+.app .sky70 strong{display:block;font-size:27px;letter-spacing:-.7px;margin:3px 0}
+.app .chart70{display:flex;align-items:end;margin-top:14px;gap:3px}
+.app .chart70 button{padding:3px 0;flex:1;background:none;display:grid;justify-items:center;gap:4px}
+.app .chart70 button[aria-pressed=true]{background:#ffffff20}
+.app .chart70 button small{font-size:11px}
+.app .chart70 i{display:block;width:clamp(7px,3cqi,21px);max-width:100%;border-radius:6px 6px 3px 3px;background:linear-gradient(#a4e7ff,#9c8bff);transform-origin:bottom}
+.app .chart70 i.neg70{background:#ff978e}
+.app .grid70{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.app .space70 progress{accent-color:var(--green);height:12px;width:100%}
+.app .space70 summary{padding:10px 0;cursor:pointer;color:var(--green);font-size:14px;font-weight:600}
+.app .ring70{width:min(170px,75%);aspect-ratio:1;display:grid;place-items:center;justify-self:center;border-radius:50%}
+.app .ring70 span{background:var(--paper);display:grid;text-align:center;place-content:center;width:76%;height:76%;border-radius:50%;font-size:13px}
+.app .ring70 b{font-size:17px}
+.app .chips70 i{width:8px;height:8px;display:inline-block;border-radius:50%;margin-right:5px}
+.app .badge70{border-radius:15px;padding:13px;background:var(--bg);display:grid;text-align:center;gap:3px;font-size:14px}
+.app .badge70 strong{font-size:30px}
+.app .won70{background:var(--soft);color:var(--green)}
+.app .hub60>.grid70{padding:12px}
+.app .bank53 .decks60{perspective:900px}
+.app .decks60 button:not([aria-pressed=true]){transform:rotateY(-5deg) scale(.97)}
+@container(max-width:290px){.app .space70 .orbit70>button:last-child{padding:7px;font-size:12px}.app .space70 .pet70{flex-basis:38px}.app .pet70 .mascot50{width:38px}.app .orbit70 b{font-size:14px}}
+@keyframes wave70{0%{transform:translateX(-8px) rotate(-7deg)}45%{transform:translateY(-5px) rotate(9deg)}100%{transform:none}}
+@keyframes fill70{from{transform:scaleY(.2)}}
+@media(prefers-reduced-motion:no-preference){
+html:not([data-power=low],[data-lite40=on],[data-effects="Battery Saver"],[data-effects=Minimal]) .app :is(.wave70,.won70 strong){animation:wave70 .48s ease-out}
+html:not([data-power=low],[data-lite40=on],[data-effects="Battery Saver"],[data-effects=Minimal]) .app .chart70 i{animation:fill70 .32s ease-out}
+html:not([data-power=low],[data-lite40=on],[data-effects="Battery Saver"],[data-effects=Minimal]) .app :is(.inner70,.talk70){animation:rise60 .22s ease-out}
+html:not([data-power=low],[data-lite40=on]) .app .decks60 button{transition:transform .18s}
+}
+.app .space70 .orbit70>button:last-child[aria-pressed=true]{background:var(--action);color:white}
+@container(max-width:305px){.app .space70>.chips70{gap:4px}.app .space70>.chips70 button{font-size:11px;padding-inline:5px}}
